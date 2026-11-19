@@ -62,8 +62,7 @@
         Modular Python utility file prepared for structured cache/storage cleanup routines and multi-language localization support across desktop builds.
       </p>
       <p>
-        <img src="
-https://img.shields.io/badge/Status-Ready%20Module-D97706?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Cache Locale Engine Status" />
+        <img src="https://img.shields.io/badge/Status-Ready%20Module-D97706?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Cache Locale Engine Status" />
       </p>
     </td>
   </tr>

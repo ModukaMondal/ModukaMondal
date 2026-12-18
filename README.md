@@ -1,86 +1,33 @@
 <div align="center">
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a,50:1d4ed8,100:06b6d4&amp;height=185&amp;section=header&amp;text=Hi%2C%20I%27m%20Moduka%20Mondal&amp;fontSize=38&amp;fontColor=ffffff&amp;animation=twinkling&amp;fontAlignY=38&amp;desc=Desktop%20Utilities%20%7C%20System%20Optimization%20%7C%20Automation&amp;descAlignY=60&amp;descSize=16" width="100%" alt="Animated Header Banner" />
-
-  <p align="center">
-    <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;random=false&amp;width=820&amp;lines=System+Cleaner+Pro+%26+Discord+Quest+Completer;Ready+Project+Files%3A+Release+Pipeline+%26+Cache+Engine;Windows+%2B+Linux+Cross-Platform+Utilities+%26+Automation" alt="Animated Typing SVG" />
-    </a>
-  </p>
-
-  <p align="center">
-    <img src="https://img.shields.io/badge/OS-Windows%20%7C%20Linux-0EA5E9?style=for-the-badge&amp;logo=windows&amp;logoColor=white" alt="OS Badge" />
-    <img src="https://img.shields.io/badge/Stack-Python%20%7C%20Rust%20%7C%20Tauri%20v2%20%7C%20Vue%203-1E293B?style=for-the-badge&amp;logo=rust&amp;logoColor=white" alt="Tech Stack Badge" />
-    <img src="https://img.shields.io/badge/Build%20%26%20Signing-PowerShell%20%7C%20signtool-10B981?style=for-the-badge" alt="Build & Signing Badge" />
-  </p>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,45:1d4ed8,100:06b6d4&height=210&section=header&text=Moduka%20Mondal&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Portable%20Desktop%20Utilities%20%7C%20Systems%20%7C%20Automation&descAlignY=62&descSize=16" width="100%"/>
+<br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=850&color=38BDF8&center=true&vCenter=true&repeat=true&width=920&lines=Omni+Portable+Downloader+v2.0.0+(Rust+Tauri+Vue);System+Cleaner+Pro+v4.6.0+%26+Discord+Quest+Completer;Zero-Footprint+Builds+%7C+OpenSSL+%26+signtool+Signing;FFmpeg+%7C+librqbit+%7C+PowerShell+%7C+Python+Workers"/>
+<br/>
+<img src="https://img.shields.io/badge/OS-Windows%20%7C%20Linux-0284C7?style=for-the-badge&logo=windows&logoColor=white"/> <img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge"/> <img src="https://img.shields.io/badge/Signing-OpenSSL%20%26%20signtool-F59E0B?style=for-the-badge"/>
 </div>
 
-<br/>
+## Tech Stack & Languages
+<div align="center"><img src="https://skillicons.dev/icons?i=rust,python,ts,js,vue,html,css,powershell,linux,windows,git,github,gitlab,nodejs,npm,bash&perline=8&theme=dark"/></div>
 
-##
-🚀 Featured Projects &amp; Ready Project Files
+| Layer | Stack |
+| :--- | :--- |
+| Desktop & UI | Rust, Tauri v2, Vue 3, Pinia, TypeScript, JavaScript, HTML5, CSS3 |
+| Workers & Scripts | Python, PyInstaller (onedir, upx=False), PowerShell, Bash |
+| Media & Security | FFmpeg, ffprobe, yt-dlp, librqbit, OpenSSL, signtool.exe, SHA-256 |
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧹 System Cleaner Pro</h3>
-      <p>
-        Cross-platform system optimization and cleanup suite built with <b>Python</b>, <b>Tkinter</b>, and <b>PyInstaller</b>—featuring cache cleaning, drive and storage utilities, hardware and network monitoring, and multi-language support.
-      </p>
-      <p>
-        <a href="https://github.com/ModukaMondal/SystemCleanerPro">
-          <img src="https://img.shields.io/badge/Repo-SystemCleanerPro-2563EB?style=for-the-badge&amp;logo=github" alt="SystemCleanerPro Repo" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎮 Discord Quest Completer (v2027.1.0)</h3>
-      <p>
-        Desktop utility built with <b>Tauri v2</b>, <b>Rust</b>, <b>Vue 3</b>, and <b>TypeScript</b>, packaged with signed release binaries (<code>signtool.exe</code>) and source archives.
-      </p>
-      <p>
-        <a href="https://github.com/ModukaMondal/discord-quest-completer">
-          <img src="https://img.shields.io/badge/Repo-discord--quest--completer-7C3AED?style=for-the-badge&amp;logo=github" alt="discord-quest-completer Repo" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📦 Ready File 1: <code>release_pipeline.ps1</code></h3>
-      <p>
-        Automated Windows build, <code>signtool.exe</code> code signing, and release packaging script prepared for clean binary distribution and GitHub updates.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Status-Ready%20Script-059669?style=for-the-badge&amp;logo=powershell&amp;logoColor=white" alt="Release Pipeline Status" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚙️ Ready File 2: <code>cache_locale_engine.py</code></h3>
-      <p>
-        Modular Python utility file prepared for structured cache/storage cleanup routines and multi-language localization support across desktop builds.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Status-Ready%20Module-D97706?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Cache Locale Engine Status" />
-      </p>
-    </td>
-  </tr>
-</table>
+## Projects
+- **Omni Portable Downloader (v2.0.0)** — Cross-platform media & torrent downloader ([GitLab Release](https://gitlab.com/ModukaMondal/omni-portable-downloader/-/releases/v2.0.0))
+- **System Cleaner Pro (v4.6.0)** — Cache cleanup & bulk uninstaller ([GitHub](https://github.com/ModukaMondal/SystemCleanerPro))
+- **Discord Quest Completer** — Tauri v2 + Rust + Vue 3 automation ([GitHub](https://github.com/ModukaMondal/discord-quest-completer))
+- **Automation & Engines** — `release_pipeline.ps1`, `cache_locale_engine.py`
 
-<br/>
+## GitHub Stats & Trophies
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=ModukaMondal&theme=onedark&no-frame=true&margin-w=10&column=4" height="125"/><br/>
+<img src="https://streak-stats.demolab.com?user=ModukaMondal&theme=tokyonight&hide_border=true" height="165"/>
+</div>
 
-## ⚡ Connect &amp; Support
+## Connect
+<p align="center"><a href="https://discord.gg/x8NHWen6gy"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a> <a href="https://t.me/RullerModuka"><img src="https://img.shields.io/badge/Telegram-@RullerModuka-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a> <a href="https://www.paypal.com/paypalme/ModukaMondal"><img src="https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white"/></a></p>
 
-<p align="left">
-  <a href="https://discord.gg/x8NHWen6gy">
-    <img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Join Discord" />
-  </a>
-  <a href="https://www.paypal.com/paypalme/ModukaMondal">
-    <img src="https://img.shields.io/badge/PayPal-Support%20%2F%20Donate-00457C?style=for-the-badge&amp;logo=paypal&amp;logoColor=white" alt="Support via PayPal" />
-  </a>
-</p>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:06b6d4,50:1d4ed8,100:0f172a&amp;height=110&amp;section=footer" width="100%" alt="Animated Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,55:1d4ed8,100:090d16&height=120&section=footer&animation=twinkling" width="100%"/>
